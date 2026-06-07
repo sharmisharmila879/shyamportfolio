@@ -1,0 +1,1201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Visual Communication Designer Portfolio — Creative storytelling, brand identity, motion graphics."
+    />
+    <title>Shyam | Viscom Student Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
+    <link rel="dns-prefetch" href="https://unpkg.com" />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/images/hero/design.webp" data-fallback-href="assets/images/hero/design.jpg"
+      type="image/webp"
+      fetchpriority="high"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    /></noscript>
+    <link rel="stylesheet" href="css/style.min.css" />
+    <link rel="stylesheet" href="css/mobile.min.css" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader" aria-hidden="true">
+      <div class="loader__inner">
+        <div class="loader__system">
+          <div class="loader__orbit" aria-hidden="true">
+            <div class="loader__ring-big"></div>
+          </div>
+          <div class="loader__core">
+            <span class="loader__letter">S</span>
+          </div>
+        </div>
+        <p class="loader__title">PORTFOLIO</p>
+        <p class="loader__subtitle">SHYAM · VISCOM STUDENT</p>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#hero" class="nav__logo">Portfolio</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__menu" id="navMenu">
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#works" class="nav__link">Graphic Design</a></li>
+          <li><a href="#photography" class="nav__link">Photography</a></li>        
+          <li><a href="#process" class="nav__link">Process</a></li>
+          <li><a href="#education" class="nav__link">Education</a></li>
+          <li>
+            <a href="#contact" class="nav__link nav__link--cta">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="hero__bg">
+          <div class="hero__slideshow">
+            <div class="hero__slide active" data-slide="0"></div>
+            <div class="hero__slide" data-slide="1"></div>
+            <div class="hero__slide" data-slide="2"></div>
+            <div class="hero__slide" data-slide="3"></div>
+          </div>
+          <div class="hero__overlay"></div>
+        </div>
+
+        <div class="hero__layout container">
+          <div class="hero__main">
+            <h1 class="hero__title hero__reveal">SHYAM RAJ D</h1>
+            <p class="hero__subtitle hero__reveal">VISUAL STORYTELLER</p>
+            <p class="hero__desc hero__reveal">
+              Creating designs, photographs and films that turn ideas into
+              experiences.
+            </p>
+            <a href="#works" class="hero__explore-btn">
+              Explore My Work
+              <span class="hero__explore-btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="hero__cards" role="tablist" aria-label="Portfolio categories">
+            
+            <button
+              class="hero__card hero__card--active"
+              type="button"
+              role="tab"
+              data-slide="0"
+              aria-selected="true"
+              aria-label="Graphic Design"
+            >
+              <img src="assets/images/hero/cards/graphic-design.webp" alt="" class="hero__card-img" loading="eager" decoding="async" data-fallback="assets/images/hero/cards/graphic-design.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+              
+            </button>
+            <button
+              class="hero__card"
+              type="button"
+              role="tab"
+              data-slide="1"
+              aria-selected="false"
+              aria-label="Photography"
+            >
+              <img src="assets/images/hero/cards/photography.webp" alt="" class="hero__card-img" loading="eager" decoding="async" data-fallback="assets/images/hero/cards/photography.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+              
+            </button>
+            <button
+              class="hero__card"
+              type="button"
+              role="tab"
+              data-slide="2"
+              aria-selected="false"
+              aria-label="Videography"
+            >
+              <img src="assets/images/hero/cards/videography.webp" alt="" class="hero__card-img" loading="eager" decoding="async" data-fallback="assets/images/hero/cards/videography.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+              
+            </button>
+            <button
+              class="hero__card"
+              type="button"
+              role="tab"
+              data-slide="3"
+              aria-selected="false"
+              aria-label="Video Editing"
+            >
+              <img src="assets/images/hero/cards/video-editing.webp" alt="" class="hero__card-img" loading="eager" decoding="async" data-fallback="assets/images/hero/cards/video-editing.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+              
+            </button>
+          </div>
+        </div>
+
+        <nav class="hero__nav" aria-label="Creative roles">
+          <button
+            type="button"
+            class="hero__nav-item hero__nav-item--active"
+            data-slide="0"
+          >
+            DESIGNER
+          </button>
+          <span class="hero__nav-dot" aria-hidden="true">•</span>
+          <button type="button" class="hero__nav-item" data-slide="1">
+            PHOTOGRAPHER
+          </button>
+          <span class="hero__nav-dot" aria-hidden="true">•</span>
+          <button type="button" class="hero__nav-item" data-slide="2">
+            VIDEOGRAPHER
+          </button>
+          <span class="hero__nav-dot" aria-hidden="true">•</span>
+          <button type="button" class="hero__nav-item" data-slide="3">
+            EDITOR
+          </button>
+        </nav>
+      </section>
+
+      <!-- About Section -->
+      <section class="about section" id="about">
+        <div class="container about__grid">
+          <div class="about__image reveal-left">
+            <div class="about__image-wrap neon-border">
+              <img src="assets/images/profile/profile.webp" alt="Alex Morgan - Visual Communication Designer" loading="lazy" decoding="async" data-fallback="assets/images/profile/profile.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </div>
+          </div>
+          <div class="about__content reveal-right">
+            <span class="section__label">About Me</span>
+            <h2 class="section__title">Crafting Visual Stories That Connect</h2>
+            <div class="about__text">
+              <p>
+                I'm a passionate Visual Communication Designer with a deep love
+                for storytelling through design. My work bridges the gap between
+                art and strategy, creating meaningful experiences that resonate
+                with audiences.
+              </p>
+              <h3>Design Philosophy</h3>
+              <p>
+                Every project begins with empathy — understanding the audience,
+                the message, and the medium. I believe great design is
+                invisible; it guides without shouting, and inspires without
+                overwhelming.
+              </p>
+              <h3>Creative Journey</h3>
+              <p>
+                From sketchbooks in high school to professional studios and
+                freelance clients, my journey has been driven by curiosity. I
+                continuously explore new tools, techniques, and narratives to
+                push creative boundaries.
+              </p>
+            </div>
+            <div class="stats">
+              <div class="stats__card glass-card neon-glow-hover">
+                <div class="stats__value">
+                  <span class="stats__number" data-count="5">0</span>
+                  <span class="stats__suffix">+</span>
+                </div>
+                <span class="stats__label">Projects</span>
+              </div>
+
+              <div class="stats__card glass-card neon-glow-hover">
+                <div class="stats__value">
+                  <span class="stats__number" data-count="1">0</span>
+                  <span class="stats__suffix stats__suffix--hidden" aria-hidden="true">+</span>
+                </div>
+                <span class="stats__label">Internships</span>
+              </div>
+              <div class="stats__card glass-card neon-glow-hover">
+                <div class="stats__value">
+                  <span class="stats__number" data-count="2">0</span>
+                  <span class="stats__suffix">+</span>
+                </div>
+                <span class="stats__label">Years Experience</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="skills section" id="skills">
+        <div class="container">
+          <h2 class="skills__heading skills__heading--center fade-up">
+            Technical Skills
+          </h2>
+          <div class="tech-skills-wrap fade-up">
+            <div class="tech-skills">
+              <div class="tech-skills__item">
+                <svg
+                  class="tech-skills__icon"
+                  viewBox="0 0 64 64"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 48 L28 32 L36 40 L52 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="12" cy="48" r="4" fill="currentColor" />
+                  <circle
+                    cx="28"
+                    cy="32"
+                    r="3.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <circle
+                    cx="36"
+                    cy="40"
+                    r="3.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <circle cx="52" cy="24" r="4" fill="currentColor" />
+                  <path
+                    d="M44 16 L52 24 L44 32"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span class="tech-skills__label">Graphic<br />Design</span>
+              </div>
+              <div class="tech-skills__divider" aria-hidden="true"></div>
+              <div class="tech-skills__item">
+                <svg
+                  class="tech-skills__icon"
+                  viewBox="0 0 64 64"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20 22 L24 16 H40 L44 22"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="14"
+                    y="22"
+                    width="36"
+                    height="26"
+                    rx="4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                  />
+                  <circle
+                    cx="32"
+                    cy="35"
+                    r="8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                  />
+                  <circle cx="44" cy="26" r="2" fill="currentColor" />
+                </svg>
+                <span class="tech-skills__label">Photo<br />Graphy</span>
+              </div>
+              <div class="tech-skills__divider" aria-hidden="true"></div>
+              <div class="tech-skills__item">
+                <svg
+                  class="tech-skills__icon"
+                  viewBox="0 0 64 64"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="10"
+                    y="18"
+                    width="44"
+                    height="28"
+                    rx="3"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                  />
+                  <line
+                    x1="18"
+                    y1="18"
+                    x2="18"
+                    y2="46"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                  />
+                  <line
+                    x1="26"
+                    y1="18"
+                    x2="26"
+                    y2="46"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                  />
+                  <line
+                    x1="38"
+                    y1="18"
+                    x2="38"
+                    y2="46"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                  />
+                  <line
+                    x1="46"
+                    y1="18"
+                    x2="46"
+                    y2="46"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                  />
+                  <rect
+                    x="30"
+                    y="24"
+                    width="4"
+                    height="16"
+                    rx="1"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span class="tech-skills__label">Video<br />Editing</span>
+              </div>
+              <div class="tech-skills__divider" aria-hidden="true"></div>
+              <div class="tech-skills__item">
+                <svg
+                  class="tech-skills__icon"
+                  viewBox="0 0 64 64"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="10"
+                    y="20"
+                    width="30"
+                    height="24"
+                    rx="3"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                  />
+                  <path d="M40 26 L54 18 V46 L40 38 Z" fill="currentColor" />
+                  <circle
+                    cx="22"
+                    cy="32"
+                    r="5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+                <span class="tech-skills__label">Video<br />Graphy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__tools">
+          <div class="skills__tools-texture" aria-hidden="true"></div>
+          <div class="container">
+            <h2 class="skills__heading skills__heading--center fade-up">
+              Software Skills
+            </h2>
+            <div class="skill-rings fade-up">
+              <div class="skill-ring" data-progress="90">
+                <div class="skill-ring__graphic">
+                  <svg viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="skill-ring__track" cx="60" cy="60" r="52" />
+                    <circle
+                      class="skill-ring__progress"
+                      cx="60"
+                      cy="60"
+                      r="52"
+                    />
+                  </svg>
+                  <div class="skill-ring__logo skill-ring__logo--ai">Ai</div>
+                </div>
+                <span class="skill-ring__name">Adobe Illustrator</span>
+              </div>
+              <div class="skill-ring" data-progress="85">
+                <div class="skill-ring__graphic">
+                  <svg viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="skill-ring__track" cx="60" cy="60" r="52" />
+                    <circle
+                      class="skill-ring__progress"
+                      cx="60"
+                      cy="60"
+                      r="52"
+                    />
+                  </svg>
+                  <div class="skill-ring__logo skill-ring__logo--ps">Ps</div>
+                </div>
+                <span class="skill-ring__name">Adobe Photoshop</span>
+              </div>
+              
+              <div class="skill-ring" data-progress="75">
+                <div class="skill-ring__graphic">
+                  <svg viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="skill-ring__track" cx="60" cy="60" r="52" />
+                    <circle
+                      class="skill-ring__progress"
+                      cx="60"
+                      cy="60"
+                      r="52"
+                    />
+                  </svg>
+                  <div class="skill-ring__logo skill-ring__logo--pr">Pr</div>
+                </div>
+                <span class="skill-ring__name">Adobe Premiere Pro</span>
+              </div>
+              <div class="skill-ring" data-progress="50">
+                <div class="skill-ring__graphic">
+                  <svg viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="skill-ring__track" cx="60" cy="60" r="52" />
+                    <circle
+                      class="skill-ring__progress"
+                      cx="60"
+                      cy="60"
+                      r="52"
+                    />
+                  </svg>
+                  <div class="skill-ring__logo skill-ring__logo--lr">Lr</div>
+                </div>
+                <span class="skill-ring__name">Adobe Lightroom</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+    <!-- GRAPHIC DESIGN Showcase -->
+    <section class="photography section" id="works">
+      <div class="container">
+        <span class="section__label section__label--center fade-up"
+          >Works</span
+        >
+        <h2 class="section__title section__title--center fade-up">
+          Graphic Design Showcase
+        </h2>
+        
+      </div>
+      <div class="photo__gallery" id="photoGallery">
+        <div class="photo__grid" data-gallery="graphic design">
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/1.0 POSTER.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/1.0 POSTER.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/1.0 POSTER.webp" alt="Portrait 1" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/1.0 POSTER.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/360_F_815957836_BaXACzALCJUfAu2wir1hnRghG7ZbxGcs.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/360_F_815957836_BaXACzALCJUfAu2wir1hnRghG7ZbxGcs.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/360_F_815957836_BaXACzALCJUfAu2wir1hnRghG7ZbxGcs.webp" alt="Portrait 2" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/360_F_815957836_BaXACzALCJUfAu2wir1hnRghG7ZbxGcs.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/Artboard 1.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/Artboard 1.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/Artboard 1.webp" alt="Portrait 3" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/Artboard 1.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/BIFOLD-01.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/BIFOLD-01.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/BIFOLD-01.webp" alt="Portrait 4" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/BIFOLD-01.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/BIFOLD-02.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/BIFOLD-02.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/BIFOLD-02.webp" alt="Portrait 5" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/BIFOLD-02.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/BROCHURE TRI FOLD-01.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/BROCHURE TRI FOLD-01.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/BROCHURE TRI FOLD-01.webp" alt="Portrait 6" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/BROCHURE TRI FOLD-01.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/BROCHURE TRI FOLD-02.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/BROCHURE TRI FOLD-02.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/BROCHURE TRI FOLD-02.webp" alt="Portrait 7" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/BROCHURE TRI FOLD-02.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/BUSINESS CARD.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/BUSINESS CARD.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/BUSINESS CARD.webp" alt="Portrait 10" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/BUSINESS CARD.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/FLYER.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/FLYER.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/FLYER.webp" alt="Portrait 11" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/FLYER.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/hangings-01.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/hangings-01.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/hangings-01.webp" alt="Portrait 12" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/hangings-01.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/hangings-02.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/hangings-02.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/hangings-02.webp" alt="Portrait 13" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/hangings-02.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/LAYOUT Package.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/LAYOUT Package.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/LAYOUT Package.webp" alt="Portrait 14" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/LAYOUT Package.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+          <a
+            href="assets/images/photography/GRAPHIC DESIGN/POSTER.webp" data-fallback-href="assets/images/photography/GRAPHIC DESIGN/POSTER.jpg"
+            class="photo__item parallax-item"
+            data-lightbox
+          >
+            <img src="assets/images/photography/GRAPHIC DESIGN/POSTER.webp" alt="Portrait 15" loading="lazy" decoding="async" data-fallback="assets/images/photography/GRAPHIC DESIGN/POSTER.png" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+          </a>
+        </div>
+        
+        
+      </div>
+      
+    </section>
+
+      <!-- Photography Showcase -->
+      <section class="photography section" id="photography">
+        <div class="container">
+          <span class="section__label section__label--center fade-up"
+            >Gallery</span
+          >
+          <h2 class="section__title section__title--center fade-up">
+            Photography Showcase
+          </h2>
+          <div class="photo__tabs fade-up">
+            
+            <button class="photo__tab active" data-tab="nature">
+              Nature 
+             </button>
+            <button class="photo__tab" data-tab="birds">
+             Birds 
+            </button>
+            <button class="photo__tab" data-tab="silhouette">Silhouette</button>
+            <button class="photo__tab" data-tab="product">Product</button>
+            <button class="photo__tab" data-tab="special effect">Special Effect</button>
+          </div>
+        </div>
+        <div class="photo__gallery" id="photoGallery">
+          
+          <div class="photo__grid active" data-gallery="nature">
+            <a
+              href="assets/images/photography/NATURE/IMG_2218.webp" data-fallback-href="assets/images/photography/NATURE/IMG_2218.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/NATURE/IMG_2218.webp" alt="Portrait 1" loading="lazy" decoding="async" data-fallback="assets/images/photography/NATURE/IMG_2218.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/NATURE/IMG_8754.webp" data-fallback-href="assets/images/photography/NATURE/IMG_8754.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/NATURE/IMG_8754.webp" alt="Portrait 2" loading="lazy" decoding="async" data-fallback="assets/images/photography/NATURE/IMG_8754.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/NATURE/IMG_8872.webp" data-fallback-href="assets/images/photography/NATURE/IMG_8872.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/NATURE/IMG_8872.webp" alt="Portrait 3" loading="lazy" decoding="async" data-fallback="assets/images/photography/NATURE/IMG_8872.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/NATURE/IMG_9693.webp" data-fallback-href="assets/images/photography/NATURE/IMG_9693.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/NATURE/IMG_9693.webp" alt="Portrait 4" loading="lazy" decoding="async" data-fallback="assets/images/photography/NATURE/IMG_9693.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/NATURE/IMG_9728.webp" data-fallback-href="assets/images/photography/NATURE/IMG_9728.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/NATURE/IMG_9728.webp" alt="Portrait 5" loading="lazy" decoding="async" data-fallback="assets/images/photography/NATURE/IMG_9728.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/NATURE/IMG_9796.webp" data-fallback-href="assets/images/photography/NATURE/IMG_9796.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/NATURE/IMG_9796.webp" alt="Portrait 6" loading="lazy" decoding="async" data-fallback="assets/images/photography/NATURE/IMG_9796.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+          </div>
+          <div class="photo__grid hidden" data-gallery="birds">
+            <a
+              href="assets/images/photography/BIRDS/bird.webp" data-fallback-href="assets/images/photography/BIRDS/bird.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/BIRDS/bird.webp" alt="Portrait 1" loading="lazy" decoding="async" data-fallback="assets/images/photography/BIRDS/bird.jpeg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/BIRDS/peacock.webp" data-fallback-href="assets/images/photography/BIRDS/peacock.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/BIRDS/peacock.webp" alt="Portrait 2" loading="lazy" decoding="async" data-fallback="assets/images/photography/BIRDS/peacock.jpeg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/BIRDS/IMG_0525.webp" data-fallback-href="assets/images/photography/BIRDS/IMG_0525.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/BIRDS/IMG_0525.webp" alt="Portrait 3" loading="lazy" decoding="async" data-fallback="assets/images/photography/BIRDS/IMG_0525.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/BIRDS/IMG_2508.webp" data-fallback-href="assets/images/photography/BIRDS/IMG_2508.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/BIRDS/IMG_2508.webp" alt="Portrait 4" loading="lazy" decoding="async" data-fallback="assets/images/photography/BIRDS/IMG_2508.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/BIRDS/IMG_2563.webp" data-fallback-href="assets/images/photography/BIRDS/IMG_2563.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/BIRDS/IMG_2563.webp" alt="Portrait 5" loading="lazy" decoding="async" data-fallback="assets/images/photography/BIRDS/IMG_2563.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/BIRDS/IMG_2729.webp" data-fallback-href="assets/images/photography/BIRDS/IMG_2729.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/BIRDS/IMG_2729.webp" alt="Portrait 6" loading="lazy" decoding="async" data-fallback="assets/images/photography/BIRDS/IMG_2729.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/BIRDS/IMG_2773.webp" data-fallback-href="assets/images/photography/BIRDS/IMG_2773.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/BIRDS/IMG_2773.webp" alt="Portrait 7" loading="lazy" decoding="async" data-fallback="assets/images/photography/BIRDS/IMG_2773.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/BIRDS/IMG_8828.webp" data-fallback-href="assets/images/photography/BIRDS/IMG_8828.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/BIRDS/IMG_8828.webp" alt="Portrait 8" loading="lazy" decoding="async" data-fallback="assets/images/photography/BIRDS/IMG_8828.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+          </div>
+          <div class="photo__grid hidden" data-gallery="silhouette">
+            <a
+              href="assets/images/photography/SILHOUTES/IMG_9893.webp" data-fallback-href="assets/images/photography/SILHOUTES/IMG_9893.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/SILHOUTES/IMG_9893.webp" alt="Portrait 1" loading="lazy" decoding="async" data-fallback="assets/images/photography/SILHOUTES/IMG_9893.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/SILHOUTES/IMG_9900.webp" data-fallback-href="assets/images/photography/SILHOUTES/IMG_9900.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/SILHOUTES/IMG_9900.webp" alt="Portrait 2" loading="lazy" decoding="async" data-fallback="assets/images/photography/SILHOUTES/IMG_9900.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/SILHOUTES/IMG_9952.webp" data-fallback-href="assets/images/photography/SILHOUTES/IMG_9952.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/SILHOUTES/IMG_9952.webp" alt="Portrait 3" loading="lazy" decoding="async" data-fallback="assets/images/photography/SILHOUTES/IMG_9952.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/SILHOUTES/IMG_9967.webp" data-fallback-href="assets/images/photography/SILHOUTES/IMG_9967.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/SILHOUTES/IMG_9967.webp" alt="Portrait 4" loading="lazy" decoding="async" data-fallback="assets/images/photography/SILHOUTES/IMG_9967.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/SILHOUTES/IMG_9994.webp" data-fallback-href="assets/images/photography/SILHOUTES/IMG_9994.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/SILHOUTES/IMG_9994.webp" alt="Portrait 5" loading="lazy" decoding="async" data-fallback="assets/images/photography/SILHOUTES/IMG_9994.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/SILHOUTES/sil_1.webp" data-fallback-href="assets/images/photography/SILHOUTES/sil_1.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/SILHOUTES/sil_1.webp" alt="Portrait 6" loading="lazy" decoding="async" data-fallback="assets/images/photography/SILHOUTES/sil_1.jpeg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+
+          </div>
+          <div class="photo__grid hidden" data-gallery="product">
+            <a
+              href="assets/images/photography/PRODUCT/IMG_2169.webp" data-fallback-href="assets/images/photography/PRODUCT/IMG_2169.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/PRODUCT/IMG_2169.webp" alt="Portrait 1" loading="lazy" decoding="async" data-fallback="assets/images/photography/PRODUCT/IMG_2169.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/PRODUCT/IMG_2310.webp" data-fallback-href="assets/images/photography/PRODUCT/IMG_2310.JPG" class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/PRODUCT/IMG_2310.webp" alt="Portrait 2" loading="lazy" decoding="async" data-fallback="assets/images/photography/PRODUCT/IMG_2310.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/PRODUCT/IMG_7712.webp" data-fallback-href="assets/images/photography/PRODUCT/IMG_7712.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/PRODUCT/IMG_7712.webp" alt="Portrait 3" loading="lazy" decoding="async" data-fallback="assets/images/photography/PRODUCT/IMG_7712.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/PRODUCT/img1.webp" data-fallback-href="assets/images/photography/PRODUCT/img1.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/PRODUCT/img1.webp" alt="Portrait 4" loading="lazy" decoding="async" data-fallback="assets/images/photography/PRODUCT/img1.jpeg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/PRODUCT/img2.webp" data-fallback-href="assets/images/photography/PRODUCT/img2.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/PRODUCT/img2.webp" alt="Portrait 5" loading="lazy" decoding="async" data-fallback="assets/images/photography/PRODUCT/img2.jpeg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/PRODUCT/img3.webp" data-fallback-href="assets/images/photography/PRODUCT/img3.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/PRODUCT/img3.webp" alt="Portrait 6" loading="lazy" decoding="async" data-fallback="assets/images/photography/PRODUCT/img3.jpeg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+          </div>
+          <div class="photo__grid hidden" data-gallery="special effect">
+            <a
+              href="assets/images/photography/SPECIAL EFFECTS/293A1773.webp" data-fallback-href="assets/images/photography/SPECIAL EFFECTS/293A1773.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/SPECIAL EFFECTS/293A1773.webp" alt="Portrait 1" loading="lazy" decoding="async" data-fallback="assets/images/photography/SPECIAL EFFECTS/293A1773.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/SPECIAL EFFECTS/293A1889.webp" data-fallback-href="assets/images/photography/SPECIAL EFFECTS/293A1889.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/SPECIAL EFFECTS/293A1889.webp" alt="Portrait 2" loading="lazy" decoding="async" data-fallback="assets/images/photography/SPECIAL EFFECTS/293A1889.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+            <a
+              href="assets/images/photography/SPECIAL EFFECTS/293A1892.webp" data-fallback-href="assets/images/photography/SPECIAL EFFECTS/293A1892.jpg"
+              class="photo__item parallax-item"
+              data-lightbox
+            >
+              <img src="assets/images/photography/SPECIAL EFFECTS/293A1892.webp" alt="Portrait 3" loading="lazy" decoding="async" data-fallback="assets/images/photography/SPECIAL EFFECTS/293A1892.jpg" onerror="if(this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback}">
+            </a>
+          </div>
+        </div>
+        <div class="photo__swipe-hint">← Swipe to explore →</div>
+      </section>
+
+      
+
+      <!-- Design Process Timeline -->
+      <section class="process section" id="process">
+        <div class="container">
+          <span class="section__label section__label--center fade-up"
+            >Workflow</span
+          >
+          <h2 class="section__title section__title--center fade-up">
+            Design Process
+          </h2>
+          <div class="timeline" id="processTimeline">
+            <div class="timeline__line">
+              <div class="timeline__line-fill" id="timelineFill"></div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content glass-card">
+                <span class="timeline__step">01</span>
+                <h3>Research</h3>
+                <p>
+                  Understanding audience, competitors, and project goals through
+                  deep discovery.
+                </p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content glass-card">
+                <span class="timeline__step">02</span>
+                <h3>Concept</h3>
+                <p>
+                  Brainstorming ideas, mood boards, and creative direction
+                  alignment.
+                </p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content glass-card">
+                <span class="timeline__step">03</span>
+                <h3>Sketching</h3>
+                <p>
+                  Rapid ideation through thumbnails, wireframes, and rough
+                  compositions.
+                </p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content glass-card">
+                <span class="timeline__step">04</span>
+                <h3>Design</h3>
+                <p>
+                  High-fidelity execution with attention to typography, color,
+                  and layout.
+                </p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content glass-card">
+                <span class="timeline__step">05</span>
+                <h3>Testing</h3>
+                <p>
+                  User feedback, iterations, and refinement for optimal impact.
+                </p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content glass-card">
+                <span class="timeline__step">06</span>
+                <h3>Final Output</h3>
+                <p>
+                  Delivery of polished assets ready for print, digital, or
+                  broadcast.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+
+      <!-- Education -->
+      <section class="education section" id="education">
+        <div class="container">
+          <span class="section__label section__label--center fade-up"
+            >Academic</span
+          >
+          <h2 class="section__title section__title--center fade-up">
+            Education
+          </h2>
+          <div class="edu-timeline fade-up" id="eduTimeline">
+            <div class="edu-timeline__line" aria-hidden="true">
+              <div class="edu-timeline__line-fill" id="eduTimelineFill"></div>
+            </div>
+            <div class="edu-timeline__item">
+              <div class="edu-timeline__marker"></div>
+              <div class="edu-timeline__content glass-card">
+                <span class="edu-timeline__year">2016 – 2023</span>
+                <h3>Foundation</h3>
+                <p>Desia Matric Hr. Sec School</p>
+                <p>Built my academic foundation while discovering my passion for Photography and creative arts.
+                </p>
+              </div>
+            </div>
+            <div class="edu-timeline__item">
+              <div class="edu-timeline__marker"></div>
+              <div class="edu-timeline__content glass-card">
+                <span class="edu-timeline__year">2023 – 2026</span>
+                <h3>Visual Communication</h3>
+                <p>
+                  Completed B.Sc Visual Communication at Vellore Institute of Technology, specializing in design, photography, Videography, Video Editing and digital media.
+                </p>
+              </div>
+            </div>
+            <div class="edu-timeline__item">
+              <div class="edu-timeline__marker"></div>
+              <div class="edu-timeline__content glass-card">
+                <span class="edu-timeline__year">2025</span>
+                <h3>Industry Experience</h3>
+                <p>Completed internship at Neelam Productions as a Designer, Video Editor, and Videographer, gaining hands-on experience in real-world creative production.</p>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="testimonials section" id="testimonials">
+        <div class="container">
+          <span class="section__label section__label--center fade-up"
+            >Testimonials</span
+          >
+          <h2 class="section__title section__title--center fade-up">
+            What People Say
+          </h2>
+          <div class="testimonials__slider fade-up" id="testimonialsSlider">
+            <div class="testimonial-card glass-card active">
+              <div class="testimonial-card__quote">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <p>
+                "Working with Shyam on our product photography projects was an excellent experience. His creativity, attention to detail, and ability to capture products in a visually compelling way helped elevate our brand presentation. The final outputs were professional, high-quality, and delivered on time. We highly appreciate his dedication and creative vision."
+              </p>
+              <div class="testimonial-card__author">
+                <strong>MYME TECHIES</strong>
+                <span>Product Photography Client</span>
+              </div>
+            </div>
+            <div class="testimonial-card glass-card">
+              <div class="testimonial-card__quote">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <p>
+                "Shyam completed his internship with Neelam Productions as a Designer, Video Editor, and Videographer. Throughout the internship, they demonstrated strong technical skills, creativity, and a professional work ethic. He can able to handle multiple creative responsibilities and deliver quality work made them a valuable member of our team. We wish him continued success in their creative journey."
+              </p>
+              <div class="testimonial-card__author">
+                <strong>Neelam Productions</strong>
+                <span>Internship Supervisor</span>
+              </div>
+            </div>
+            
+          </div>
+          <div class="testimonials__dots" id="testimonialDots"></div>
+        </div>
+      </section>
+
+      <!-- Resume Section -->
+      <section class="resume section" id="resume">
+        <div class="container">
+          <div class="resume__card glass-card">
+            <div class="resume__glow"></div>
+            <span class="section__label">Downloads</span>
+            <h2 class="section__title">Ready to Collaborate?</h2>
+            <p class="resume__text">
+              Download my resume to know more about me.
+            </p>
+            <div class="resume__buttons">
+              <a href="assets/resume/SHYAMRAJ_RESUME.pdf" class="btn btn--glow" download>
+                <i class="fas fa-file-pdf"></i> Download Resume
+              </a>
+            
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <span class="section__label section__label--center fade-up"
+            >Get in Touch</span
+          >
+          <h2 class="section__title section__title--center fade-up">
+            Let's Create Together
+          </h2>
+          <div class="contact__grid fade-up">
+            <form class="contact__form glass-card" id="contactForm">
+              <div class="form__group">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder=" "
+                />
+                <label for="name">Your Name</label>
+              </div>
+              <div class="form__group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder=" "
+                />
+                <label for="email">Email Address</label>
+              </div>
+              <div class="form__group">
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  placeholder=" "
+                />
+                <label for="subject">Subject</label>
+              </div>
+              <div class="form__group">
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder=" "
+                ></textarea>
+                <label for="message">Message</label>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">
+                Send Message
+              </button>
+            </form>
+            <div class="contact__info">
+              <div class="contact__card glass-card">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <a href="mailto:d.shyamraj1206@gmail.com"
+                  >d.shyamraj1206@gmail.com</a
+                >
+              </div>
+              <div class="contact__card glass-card">
+                <i class="fas fa-phone"></i>
+                <h3>Phone</h3>
+                <a href="tel:+918524897989">+91 8524897989</a>
+              </div>
+              <div class="contact__card glass-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Location</h3>
+                <p>Vellore, Tamil Nadu</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__neon-line"></div>
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo">Portfolio</a>
+          <p>Visual Communication Designer crafting stories through design.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#works">Graphic Design</a></li>
+            <li><a href="#photography">Photography</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__social">
+          <h4>Follow Me</h4>
+          <div class="footer__icons">
+            <a href="https://www.instagram.com/raju_____1206?igsh=ZGFiYXBzNjFlc2Vt" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <!-- <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a> -->
+            <a href="https://www.linkedin.com/in/shyam-raj-19745a405" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="https://www.facebook.com/share/175fHYBhrA/" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom container">
+        <p>&copy; 2026 SHYAM RAJ. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Close">
+        &times;
+      </button>
+      <button class="lightbox__prev" id="lightboxPrev" aria-label="Previous">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="">
+      <button class="lightbox__next" id="lightboxNext" aria-label="Next">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal" aria-hidden="true">
+      <div class="video-modal__backdrop" id="videoModalClose"></div>
+      <div class="video-modal__content">
+        <button
+          class="video-modal__close"
+          id="videoModalBtn"
+          aria-label="Close"
+        >
+          &times;
+        </button>
+        <video id="modalVideo" controls playsinline></video>
+      </div>
+    </div>
+
+    <!-- Scripts (deferred — non-blocking) -->
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+    ></script>
+    <script
+      defer
+      src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"
+    ></script>
+    <script defer src="js/gsap.min.js"></script>
+    <script defer src="js/script.min.js"></script>
+  </body>
+</html>
